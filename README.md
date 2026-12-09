@@ -1,2 +1,4 @@
 # Merge-conflict-demo
-Demonstration of GitHub merge conflict creation and resolution
+Project Description:
+This project is developed using Python.
+Developer: Alice
